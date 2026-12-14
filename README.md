@@ -2,6 +2,8 @@
 
 A small re-analysis of the hole positions under the front-dial calendar ring of the Antikythera mechanism.
 
+By Danila Kulakov and Alexandr Zavyalov.
+
 - **Data:** Thoeni, Budiselic & Ramsey (2019), Harvard Dataverse, [doi:10.7910/DVN/VJGLVS](https://doi.org/10.7910/DVN/VJGLVS) (CC0). Copies are in `data/`.
 - **Model:** Woan & Bayley (2024), *An improved calendar ring hole-count for the Antikythera mechanism*, [arXiv:2403.00040](https://arxiv.org/abs/2403.00040); Horological Journal, July 2024.
 
@@ -30,7 +32,7 @@ The fitted offset of the second piece is about (+0.37, +0.13) mm in arc-centre p
 - This is a **profile likelihood** (maximised over all nuisance parameters), not the full Bayesian marginalisation of the paper. Intervals come from exp(−Δ/2) weights on a grid in N.
 - The crack is seen next to the hole row, not through it. A hidden break is one explanation of the residual pattern; a local distortion of the plate, or a measurement artefact, would be others.
 - The alternative "random-walk" error model in `robust.py` is disfavoured by the data (lag-1 correlation of neighbouring inter-hole distances is −0.47; independent position errors predict −0.5), so the paper's error model is kept throughout.
-- Not peer reviewed. Written by a hobbyist with the help of an AI coding assistant (Claude Code). Every number above is printed by the scripts here.
+- Not peer reviewed. The authors are not specialists in this field, and the analysis was written with the help of an AI coding assistant (Claude Code). Every number above is printed by the scripts here.
 
 ## Reproduce
 
