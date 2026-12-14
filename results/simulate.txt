@@ -1,0 +1,17 @@
+real data: N=355.24 r=77.34 sigma_r=0.0258 sigma_t=0.1226
+  gain in -2lnL by split position (new piece starts at hole h): {38: 7.0, 40: 3.4, 42: 0.7, 44: 2.1, 46: 2.4, 48: 3.5, 50: 8.3, 52: 9.9, 54: 9.8, 56: 14.3, 58: 22.4, 60: 40.6, 62: 23.5, 64: 18.3}
+  best split: before hole 60, gain 40.6
+simulating 2000 rings with a rigid Section 3 (same geometry, Gaussian errors with the fitted sigmas); for each, the best gain over the same 14 split positions
+{
+ "runs": 2000,
+ "real_gain": 40.59348186121588,
+ "real_split": 60,
+ "sim_mean": 8.557957866361466,
+ "sim_p95": 15.652556433571572,
+ "sim_p99": 20.06344049967143,
+ "sim_max": 26.532534701152258,
+ "exceed": 0,
+ "N_mean": 355.2247504838306,
+ "N_sd": 1.2126177350891951,
+ "seconds": 67.4
+}

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" width="920" height="640" font-family="Helvetica, Arial, sans-serif">
+<rect width="920" height="640" fill="#ffffff"/>
+<text x="76" y="36" font-size="19" font-weight="bold" fill="#191919">Section 3 of the calendar ring does not fit as one rigid arc</text>
+<text x="76" y="58" font-size="13" fill="#666666">Antikythera mechanism, Fragment C, holes 33–69. Data: Thoeni, Budiselic &amp; Ramsey (2019). Model: Woan &amp; Bayley (2024).</text>
+<text x="76" y="96" font-size="14" font-weight="bold" fill="#191919">Radial residual, µm<tspan dx="10" font-weight="normal" font-size="13" fill="#666666">published model, Section 3 as one arc (σr = 26 µm)</tspan></text>
+<line x1="76" x2="884" y1="318.0" y2="318.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="322.0" font-size="12" text-anchor="end" fill="#666666">-100</text>
+<line x1="76" x2="884" y1="266.5" y2="266.5" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="270.5" font-size="12" text-anchor="end" fill="#666666">-50</text>
+<line x1="76" x2="884" y1="215.0" y2="215.0" stroke="#191919" stroke-width="1"/>
+<text x="66" y="219.0" font-size="12" text-anchor="end" fill="#666666">0</text>
+<line x1="76" x2="884" y1="163.5" y2="163.5" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="167.5" font-size="12" text-anchor="end" fill="#666666">+50</text>
+<line x1="76" x2="884" y1="112.0" y2="112.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="116.0" font-size="12" text-anchor="end" fill="#666666">+100</text>
+<line x1="86.9" x2="86.9" y1="215.0" y2="222.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="86.9" cy="222.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 33: -7 µm</title></circle>
+<line x1="108.8" x2="108.8" y1="215.0" y2="209.6" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="108.8" cy="209.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 34: +5 µm</title></circle>
+<line x1="130.6" x2="130.6" y1="215.0" y2="207.5" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="130.6" cy="207.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 35: +7 µm</title></circle>
+<line x1="152.4" x2="152.4" y1="215.0" y2="239.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="152.4" cy="239.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 36: -23 µm</title></circle>
+<line x1="174.3" x2="174.3" y1="215.0" y2="228.4" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="174.3" cy="228.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 37: -13 µm</title></circle>
+<line x1="196.1" x2="196.1" y1="215.0" y2="203.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="196.1" cy="203.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 38: +12 µm</title></circle>
+<line x1="217.9" x2="217.9" y1="215.0" y2="199.8" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="217.9" cy="199.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 39: +15 µm</title></circle>
+<line x1="239.8" x2="239.8" y1="215.0" y2="203.5" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="239.8" cy="203.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 40: +11 µm</title></circle>
+<line x1="261.6" x2="261.6" y1="215.0" y2="208.7" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="261.6" cy="208.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 41: +6 µm</title></circle>
+<line x1="283.5" x2="283.5" y1="215.0" y2="211.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="283.5" cy="211.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 42: +4 µm</title></circle>
+<line x1="305.3" x2="305.3" y1="215.0" y2="217.3" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="305.3" cy="217.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 43: -2 µm</title></circle>
+<line x1="327.1" x2="327.1" y1="215.0" y2="194.7" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="327.1" cy="194.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 44: +20 µm</title></circle>
+<line x1="349.0" x2="349.0" y1="215.0" y2="214.3" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="349.0" cy="214.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 45: +1 µm</title></circle>
+<line x1="370.8" x2="370.8" y1="215.0" y2="205.6" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="370.8" cy="205.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 46: +9 µm</title></circle>
+<line x1="392.6" x2="392.6" y1="215.0" y2="213.7" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="392.6" cy="213.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 47: +1 µm</title></circle>
+<line x1="414.5" x2="414.5" y1="215.0" y2="186.3" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="414.5" cy="186.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 48: +28 µm</title></circle>
+<line x1="436.3" x2="436.3" y1="215.0" y2="226.7" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="436.3" cy="226.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 49: -11 µm</title></circle>
+<line x1="458.2" x2="458.2" y1="215.0" y2="243.2" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="458.2" cy="243.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 50: -27 µm</title></circle>
+<line x1="480.0" x2="480.0" y1="215.0" y2="194.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="480.0" cy="194.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 51: +20 µm</title></circle>
+<line x1="501.8" x2="501.8" y1="215.0" y2="250.4" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="501.8" cy="250.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 52: -34 µm</title></circle>
+<line x1="523.7" x2="523.7" y1="215.0" y2="225.5" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="523.7" cy="225.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 53: -10 µm</title></circle>
+<line x1="545.5" x2="545.5" y1="215.0" y2="235.8" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="545.5" cy="235.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 54: -20 µm</title></circle>
+<line x1="567.4" x2="567.4" y1="215.0" y2="248.8" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="567.4" cy="248.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 55: -33 µm</title></circle>
+<line x1="589.2" x2="589.2" y1="215.0" y2="250.2" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="589.2" cy="250.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 56: -34 µm</title></circle>
+<line x1="611.0" x2="611.0" y1="215.0" y2="243.1" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="611.0" cy="243.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 57: -27 µm</title></circle>
+<line x1="632.9" x2="632.9" y1="215.0" y2="242.2" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="632.9" cy="242.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 58: -26 µm</title></circle>
+<line x1="654.7" x2="654.7" y1="215.0" y2="231.8" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="654.7" cy="231.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 59: -16 µm</title></circle>
+<line x1="676.5" x2="676.5" y1="215.0" y2="155.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="676.5" cy="155.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 60: +58 µm</title></circle>
+<line x1="698.4" x2="698.4" y1="215.0" y2="172.1" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="698.4" cy="172.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 61: +42 µm</title></circle>
+<line x1="720.2" x2="720.2" y1="215.0" y2="198.2" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="720.2" cy="198.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 62: +16 µm</title></circle>
+<line x1="742.1" x2="742.1" y1="215.0" y2="127.8" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="742.1" cy="127.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 63: +85 µm</title></circle>
+<line x1="763.9" x2="763.9" y1="215.0" y2="178.5" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="763.9" cy="178.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 64: +35 µm</title></circle>
+<line x1="785.7" x2="785.7" y1="215.0" y2="187.0" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="785.7" cy="187.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 65: +27 µm</title></circle>
+<line x1="807.6" x2="807.6" y1="215.0" y2="230.1" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="807.6" cy="230.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 66: -15 µm</title></circle>
+<line x1="829.4" x2="829.4" y1="215.0" y2="233.2" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="829.4" cy="233.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 67: -18 µm</title></circle>
+<line x1="851.2" x2="851.2" y1="215.0" y2="255.7" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="851.2" cy="255.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 68: -39 µm</title></circle>
+<line x1="873.1" x2="873.1" y1="215.0" y2="247.8" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="873.1" cy="247.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"><title>hole 69: -32 µm</title></circle>
+<text x="76" y="380" font-size="14" font-weight="bold" fill="#191919">Improvement in −2 ln L<tspan dx="10" font-weight="normal" font-size="13" fill="#666666">if the holes from h onwards may shift and rotate as a separate piece (3 extra parameters)</tspan></text>
+<line x1="76" x2="884" y1="566.0" y2="566.0" stroke="#191919" stroke-width="1"/>
+<text x="66" y="570.0" font-size="12" text-anchor="end" fill="#666666">0</text>
+<line x1="76" x2="884" y1="528.2" y2="528.2" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="532.2" font-size="12" text-anchor="end" fill="#666666">10</text>
+<line x1="76" x2="884" y1="490.4" y2="490.4" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="494.4" font-size="12" text-anchor="end" fill="#666666">20</text>
+<line x1="76" x2="884" y1="452.7" y2="452.7" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="456.7" font-size="12" text-anchor="end" fill="#666666">30</text>
+<line x1="76" x2="884" y1="414.9" y2="414.9" stroke="#e4e4e4" stroke-width="1"/>
+<text x="66" y="418.9" font-size="12" text-anchor="end" fill="#666666">40</text>
+<path d="M168.8,566 V543.7 Q168.8,539.7 172.8,539.7 H197.6 Q201.6,539.7 201.6,543.7 V566 Z" fill="#257de0"><title>split before hole 38: 7.0</title></path>
+<path d="M212.5,566 V557.2 Q212.5,553.2 216.5,553.2 H241.2 Q245.2,553.2 245.2,557.2 V566 Z" fill="#257de0"><title>split before hole 40: 3.4</title></path>
+<path d="M256.2,566 V564.7 Q256.2,563.3 257.5,563.3 H287.6 Q288.9,563.3 288.9,564.7 V566 Z" fill="#257de0"><title>split before hole 42: 0.7</title></path>
+<path d="M299.8,566 V562.0 Q299.8,558.0 303.8,558.0 H328.6 Q332.6,558.0 332.6,562.0 V566 Z" fill="#257de0"><title>split before hole 44: 2.1</title></path>
+<path d="M343.5,566 V561.0 Q343.5,557.0 347.5,557.0 H372.3 Q376.3,557.0 376.3,561.0 V566 Z" fill="#257de0"><title>split before hole 46: 2.4</title></path>
+<path d="M387.2,566 V556.9 Q387.2,552.9 391.2,552.9 H415.9 Q419.9,552.9 419.9,556.9 V566 Z" fill="#257de0"><title>split before hole 48: 3.5</title></path>
+<path d="M430.9,566 V538.5 Q430.9,534.5 434.9,534.5 H459.6 Q463.6,534.5 463.6,538.5 V566 Z" fill="#257de0"><title>split before hole 50: 8.3</title></path>
+<path d="M474.5,566 V532.7 Q474.5,528.7 478.5,528.7 H503.3 Q507.3,528.7 507.3,532.7 V566 Z" fill="#257de0"><title>split before hole 52: 9.9</title></path>
+<path d="M518.2,566 V532.8 Q518.2,528.8 522.2,528.8 H547.0 Q551.0,528.8 551.0,532.8 V566 Z" fill="#257de0"><title>split before hole 54: 9.8</title></path>
+<path d="M561.9,566 V516.0 Q561.9,512.0 565.9,512.0 H590.6 Q594.6,512.0 594.6,516.0 V566 Z" fill="#257de0"><title>split before hole 56: 14.3</title></path>
+<path d="M605.6,566 V485.5 Q605.6,481.5 609.6,481.5 H634.3 Q638.3,481.5 638.3,485.5 V566 Z" fill="#257de0"><title>split before hole 58: 22.4</title></path>
+<path d="M649.2,566 V416.6 Q649.2,412.6 653.2,412.6 H678.0 Q682.0,412.6 682.0,416.6 V566 Z" fill="#257de0"><title>split before hole 60: 40.6</title></path>
+<path d="M692.9,566 V481.3 Q692.9,477.3 696.9,477.3 H721.7 Q725.7,477.3 725.7,481.3 V566 Z" fill="#257de0"><title>split before hole 62: 23.5</title></path>
+<path d="M736.6,566 V500.9 Q736.6,496.9 740.6,496.9 H765.4 Q769.4,496.9 769.4,500.9 V566 Z" fill="#257de0"><title>split before hole 64: 18.3</title></path>
+<text x="665.6" y="405.6" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">40.6</text>
+<line x1="76" x2="884" y1="465.8" y2="465.8" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="84" y="459.8" font-size="12" fill="#666666">largest gain among 2000 simulated rigid rings: 26.5</text>
+<line x1="76" x2="884" y1="490.2" y2="490.2" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="84" y="484.2" font-size="12" fill="#666666">99th percentile of the simulated rings: 20.1</text>
+<line x1="665.6" x2="665.6" y1="110" y2="322" stroke="#191919" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="657.6" y="124" font-size="12" text-anchor="end" fill="#191919">radial crack in the adjacent outer band,</text>
+<text x="657.6" y="139" font-size="12" text-anchor="end" fill="#191919">above holes 59–60 in the X-ray composite</text>
+<line x1="130.6" x2="130.6" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="130.6" y="339" font-size="12" text-anchor="middle" fill="#666666">35</text>
+<line x1="239.8" x2="239.8" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="239.8" y="339" font-size="12" text-anchor="middle" fill="#666666">40</text>
+<line x1="349.0" x2="349.0" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="349.0" y="339" font-size="12" text-anchor="middle" fill="#666666">45</text>
+<line x1="458.2" x2="458.2" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="458.2" y="339" font-size="12" text-anchor="middle" fill="#666666">50</text>
+<line x1="567.4" x2="567.4" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="567.4" y="339" font-size="12" text-anchor="middle" fill="#666666">55</text>
+<line x1="676.5" x2="676.5" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="676.5" y="339" font-size="12" text-anchor="middle" fill="#666666">60</text>
+<line x1="785.7" x2="785.7" y1="320" y2="324" stroke="#666666" stroke-width="1"/>
+<text x="785.7" y="339" font-size="12" text-anchor="middle" fill="#666666">65</text>
+<line x1="130.6" x2="130.6" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="130.6" y="587" font-size="12" text-anchor="middle" fill="#666666">35</text>
+<line x1="239.8" x2="239.8" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="239.8" y="587" font-size="12" text-anchor="middle" fill="#666666">40</text>
+<line x1="349.0" x2="349.0" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="349.0" y="587" font-size="12" text-anchor="middle" fill="#666666">45</text>
+<line x1="458.2" x2="458.2" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="458.2" y="587" font-size="12" text-anchor="middle" fill="#666666">50</text>
+<line x1="567.4" x2="567.4" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="567.4" y="587" font-size="12" text-anchor="middle" fill="#666666">55</text>
+<line x1="676.5" x2="676.5" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="676.5" y="587" font-size="12" text-anchor="middle" fill="#666666">60</text>
+<line x1="785.7" x2="785.7" y1="566" y2="572" stroke="#666666" stroke-width="1"/>
+<text x="785.7" y="587" font-size="12" text-anchor="middle" fill="#666666">65</text>
+<text x="480.0" y="358" font-size="12" text-anchor="middle" fill="#666666">hole number</text>
+<text x="480.0" y="606" font-size="12" text-anchor="middle" fill="#666666">position of the split (bar between holes h−1 and h)</text>
+<text x="76" y="628" font-size="11.5" fill="#666666">Simulated rings: same geometry, Section 3 rigid, Gaussian errors with the fitted σr and σt; for each ring the best of the same 14 split positions is kept.</text>
+</svg>

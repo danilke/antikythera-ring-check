@@ -1,0 +1,28 @@
+== 1. Subsets of the data (last three numbers: how much worse -2lnL is for N = 354 / 360 / 365 than for the best N)
+all sections                                 n=79  N= 355.0  68%: 353.7-356.3  95%: 352.5-357.5  r=77.29  | 354:  0.9 360: 12.9 365: 44.4
+trimmed (no fracture-adjacent holes)         n=66  N= 354.0  68%: 352.5-355.2  95%: 351.1-356.5  r=77.10  | 354:  0.0 360: 17.0 365: 45.9
+without section 1                            n=57  N= 356.5  68%: 354.7-357.4  95%: 353.4-358.8  r=77.37  | 354:  3.0 360:  7.1 365: 31.5
+without section 2                            n=70  N= 355.5  68%: 353.9-356.3  95%: 352.7-357.5  r=77.39  | 354:  1.2 360: 13.5 365: 46.1
+without section 3                            n=42  N= 350.5  68%: 346.3-354.7  95%: 342.2-359.1  r=77.27  | 354:  0.7 360:  4.6 365:  9.9
+without section 7                            n=73  N= 355.0  68%: 353.6-356.3  95%: 352.4-357.5  r=77.30  | 354:  0.8 360: 12.6 365: 42.5
+section 3 only                               n=37  N= 356.5  68%: 354.7-357.5  95%: 353.4-358.9  r=77.38  | 354:  3.0 360:  6.5 365: 27.1
+section 1 only                               n=22  N= 351.5  68%: 347.0-355.4  95%: 342.8-360.0  r=77.68  | 354:  0.4 360:  4.0 365:  8.8
+section 3 split in half (at hole 52)         n=79  N= 360.0  68%: 356.3-363.0  95%: 353.1-366.4  r=78.63  | 354:  3.1 360:  0.0 365:  2.3
+sections 1 and 3 both split in half          n=79  N= 366.5  68%: 361.7-371.5  95%: 357.1-376.6  r=79.55  | 354:  7.0 360:  1.9 365:  0.1
+
+== 2. Independent position errors, or errors that accumulate hole to hole?
+  inter-hole distances: 72, mean 1.3668 mm, sd 0.1276 mm
+  lag-1 correlation of neighbouring distances: -0.47 (67 pairs)   [independent position errors give -0.5, stepping off hole by hole gives 0]
+  standard error of that estimate: about 0.12
+
+== 3. Alternative error model: tangential error accumulates from hole to hole (random walk)
+  all sections                   N= 358.0  68%: 353.4-362.0  95%: 349.3-366.2  r=77.40  step sd 0.127 mm | 354:  0.9 360:  0.2 365:  2.7
+  trimmed (no fracture-adjacent holes) N= 356.0  68%: 351.1-360.0  95%: 346.7-364.5  r=77.14  step sd 0.124 mm | 354:  0.2 360:  0.9 365:  4.2
+  section 3 split in half (at hole 52) N= 365.5  68%: 359.9-370.6  95%: 354.8-375.9  r=79.03  step sd 0.128 mm | 354:  4.7 360:  1.0 365:  0.0
+
+== 4. Curvature only (no spacing information): which radius do the arcs allow?
+  r = 77.3 mm, 68%: 77.0-77.6, 95%: 76.8-77.8; radial scatter 0.026 mm
+  best: r=77.3 -> N = 2*pi*r/spacing = 355.3
+  lower 95% bound: r=76.8 -> N = 2*pi*r/spacing = 352.9
+  upper 95% bound: r=77.8 -> N = 2*pi*r/spacing = 357.7
+  with a mean spacing of 1.367 mm, 365 holes need r = 79.4 mm; 360 need 78.3 mm; 354 need 77.0 mm
